@@ -1,4 +1,4 @@
-#!/usr/bin/env bash
+#!/data/data/com.termux/files/usr/bin/env bash
 # ssh-print-match.sh - Compare an SSH key's fingerprint against a fingerprint file.
 
 set -euo pipefail
